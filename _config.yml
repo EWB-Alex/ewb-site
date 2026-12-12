@@ -3,7 +3,7 @@ description: Custom Boutique Electronics
 baseurl: "" # for root site
 url: "https://electronicworksbureau.com"
 
-# Day-to-day settings (email, commissions switch, ticker) live in
+# Day-to-day settings (email, ticker) live in
 # _data/settings.yml so they can be edited in Pages CMS.
 
 # Every page uses the site layout by default

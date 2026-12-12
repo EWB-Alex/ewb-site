@@ -5,9 +5,6 @@
 - label: Shop
   url: /shop
   path: shop.md
-- label: Commissions
-  url: /commissions
-  path: commissions.md
 - label: Projects
   url: /projects
   path: projects.md

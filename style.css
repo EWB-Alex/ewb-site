@@ -471,23 +471,6 @@ main li {
   margin-right: 4px;
 }
 
-.is-open .led,
-.notice-open .led {
-  /* lit: bright and glowing */
-  background: radial-gradient(circle at 35% 35%, #ffffff, #ffe14a 45%, #c79a00);
-  box-shadow: 0 0 6px 2px rgba(255, 210, 0, 0.8);
-}
-
-.is-closed .led,
-.notice-closed .led {
-  /* unlit: dark and flat */
-  background: radial-gradient(circle at 35% 35%, #9a9a9a, #4a4a4a 60%, #202020);
-}
-
-.desk-status {
-  font-size: 14px;
-}
-
 /* Visitor counter */
 .box-counter {
   text-align: center;
@@ -513,39 +496,6 @@ main li {
   color: #39ff14;
   background: #111;
   font-variant-numeric: tabular-nums;
-}
-
-/* ---------- Notices ---------- */
-.notice {
-  margin: 14px 0;
-  padding: 8px 12px;
-  border: 1px solid;
-}
-
-.notice p {
-  margin: 2px 0;
-}
-
-.notice-open {
-  background: #eef4ff;
-  border-color: var(--accent);
-}
-
-.notice-closed {
-  background: #f3f3f1;
-  border-color: var(--chrome-lo);
-}
-
-.notice-line {
-  font-size: 15px;
-}
-
-.notice-note {
-  font-size: 13px;
-}
-
-.notice-link {
-  font-size: 13px;
 }
 
 .welcome {
@@ -763,19 +713,7 @@ main h2.product-name {
   border-color: var(--gold-2);
 }
 
-/* ---------- Commissions / contact bits ---------- */
-.steps {
-  padding-left: 1.6em;
-}
-
-.steps li {
-  margin-bottom: 8px;
-}
-
-.cta {
-  margin: 18px 0;
-}
-
+/* ---------- Contact bits ---------- */
 .email-big {
   font-size: 18px;
   font-weight: bold;
@@ -1306,8 +1244,6 @@ main h2:not(.product-name)::before {
   :root:not([data-theme="light"]) .btn-gold, :root:not([data-theme="light"]) .btn-gold:visited { background: linear-gradient(var(--gold-1), var(--gold-2)); color: #000000; }
   :root:not([data-theme="light"]) .btn-gold:hover { background: linear-gradient(#fff3b8, #ffc824); color: #000000; }
   :root:not([data-theme="light"]) .tabs a.active, :root:not([data-theme="light"]) .tabs a.active:visited { background: var(--brand); color: #ffffff; }
-  :root:not([data-theme="light"]) .notice-open { background: #1a2640; }
-  :root:not([data-theme="light"]) .notice-closed { background: #252826; }
   :root:not([data-theme="light"]) .welcome { background: linear-gradient(#2a2513, #322b12); border-color: #6b5a20; }
   :root:not([data-theme="light"]) .under-construction { background: #2a2513; }
   :root:not([data-theme="light"]) .product { background: #1b201d; }
@@ -1371,8 +1307,6 @@ main h2:not(.product-name)::before {
 :root[data-theme="dark"] .btn-gold, :root[data-theme="dark"] .btn-gold:visited { background: linear-gradient(var(--gold-1), var(--gold-2)); color: #000000; }
 :root[data-theme="dark"] .btn-gold:hover { background: linear-gradient(#fff3b8, #ffc824); color: #000000; }
 :root[data-theme="dark"] .tabs a.active, :root[data-theme="dark"] .tabs a.active:visited { background: var(--brand); color: #ffffff; }
-:root[data-theme="dark"] .notice-open { background: #1a2640; }
-:root[data-theme="dark"] .notice-closed { background: #252826; }
 :root[data-theme="dark"] .welcome { background: linear-gradient(#2a2513, #322b12); border-color: #6b5a20; }
 :root[data-theme="dark"] .under-construction { background: #2a2513; }
 :root[data-theme="dark"] .product { background: #1b201d; }

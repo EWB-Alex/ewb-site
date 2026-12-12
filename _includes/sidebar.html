@@ -10,18 +10,6 @@
   </section>
 
   <section class="box">
-    <h2 class="box-title"><span class="box-title-text">Commission Desk</span></h2>
-    <div class="box-body">
-      <p class="desk-status {% if site.data.settings.commissions_open %}is-open{% else %}is-closed{% endif %}">
-        <span class="led" aria-hidden="true"></span>
-        Now <strong>{% if site.data.settings.commissions_open %}OPEN{% else %}CLOSED{% endif %}</strong>
-      </p>
-      {% assign note = site.data.settings.commissions_note | strip %}{% if note != "" %}<p class="small">{{ note }}</p>{% endif %}
-      <p class="small"><a href="{{ '/commissions' | relative_url }}">{% if site.data.settings.commissions_open %}Start an inquiry{% else %}Join the waitlist{% endif %} &raquo;</a></p>
-    </div>
-  </section>
-
-  <section class="box">
     <h2 class="box-title"><span class="box-title-text">Customer Service</span></h2>
     <div class="box-body">
       <p class="small">Questions about an order? We reply {{ site.data.settings.reply_time }}.</p>
